@@ -7,4 +7,6 @@
 - Documentación:
   - Cada uno documentará la parte que ha codificado incluyendo casos de Prueba y casos de uso.
 
-# 
+# Esquema Visual del Menú
+![Menú Principal Super Paco](https://user-images.githubusercontent.com/95859973/159538866-79c93130-ea7d-4f38-b544-880e2cbcca59.png)
+ 
